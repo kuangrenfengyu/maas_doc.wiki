@@ -99,4 +99,4 @@ http://<your.maas.ip>:5240/MAAS/
 
 这个是由 MAAS 的工作机制造成的。所以在 MAAS 安装的系统中要想修改内核参数，需要在 MAAS 中进行设置，其位置在
 
-![GlobalKernelParameters](https://github.com/kuangrenfengyu/maas_doc/blob/master/GlobalKernelParameters.jpg)
+![GlobalKernelParameters](https://github.com/kuangrenfengyu/maas_doc/blob/master/GlobalKernelParameters.JPG)

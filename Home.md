@@ -39,7 +39,7 @@ http://<your.maas.ip>:5240/MAAS/
 
 > 请注意，MAAS 默认的访问端口为 5240 ，请严格按照上面的地址输入，其实尖括号位置替换为你实际 MAAS 服务器上的地址。
 
-![第一次登陆初始化](Complete+first+user+configuration.jpg)
+![第一次登陆初始化](https://github.com/kuangrenfengyu/maas_doc/blob/master/Complete+first+user+configuration.jpg)
 
 在此需要设置的选项主要有：
 
@@ -53,7 +53,7 @@ http://<your.maas.ip>:5240/MAAS/
 
 #### 设置 MAAS 网络
 
-![设置 subnets](Subnets.PNG)
+![设置 subnets](https://github.com/kuangrenfengyu/maas_doc/blob/master/Subnets.PNG)
 
 在这里设置 MAAS 服务器需要管理的网络信息。
 
@@ -63,7 +63,7 @@ http://<your.maas.ip>:5240/MAAS/
 
 #### 设置 DHCP
 
-![打开 DHCP](Turn+on+DHCP.jpg)
+![打开 DHCP](https://github.com/kuangrenfengyu/maas_doc/blob/master/Turn+on+DHCP.jpg)
 
 这里的 DHCP 有两种模式，提供服务模式和客户端模式。
 
@@ -73,17 +73,17 @@ http://<your.maas.ip>:5240/MAAS/
 
 在 MAAS 接管服务器后，服务会出现在下面的列表中。状态一栏显示 NEW。
 
-![服务器列表](Deploy+at+the+press+of+a+button.jpg)
+![服务器列表](https://github.com/kuangrenfengyu/maas_doc/blob/master/Deploy+at+the+press+of+a+button.jpg)
 
 #### 初始化服务器
 
-![初始化服务器](commission.jpg)
+![初始化服务器](https://github.com/kuangrenfengyu/maas_doc/blob/master/commission.jpg)
 
 在初始化结束后，服务器的状态将变为 READY，表示服务器可以安装操作系统了。
 
 #### 给服务器安装操作系统
 
-![查看服务器配置](deploy.jpg)
+![查看服务器配置](https://github.com/kuangrenfengyu/maas_doc/blob/master/deploy.jpg)
 
 ## 问题及对策
 
@@ -99,4 +99,4 @@ http://<your.maas.ip>:5240/MAAS/
 
 这个是由 MAAS 的工作机制造成的。所以在 MAAS 安装的系统中要想修改内核参数，需要在 MAAS 中进行设置，其位置在
 
-![GlobalKernelParameters](GlobalKernelParameters.PNG)
+![GlobalKernelParameters](https://github.com/kuangrenfengyu/maas_doc/blob/master/GlobalKernelParameters.PNG)

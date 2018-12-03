@@ -53,7 +53,7 @@ http://<your.maas.ip>:5240/MAAS/
 
 #### 设置 MAAS 网络
 
-![设置 subnets](https://github.com/kuangrenfengyu/maas_doc/blob/master/Subnets.PNG)
+![设置 subnets](https://github.com/kuangrenfengyu/maas_doc/blob/master/Subnets.JPG)
 
 在这里设置 MAAS 服务器需要管理的网络信息。
 

@@ -125,7 +125,7 @@ http://<your.maas.ip>:5240/MAAS/
 
 如果需要自动为部署的服务器生成网络配置文件，则需要在此处先配置网络信息。否则在部署操作系统后就没有办法更改此处的配置了，只能在服务器上手动进行更改。
 
-![Machines-MachineSummary-Interfaces](Machines-MachineSummary-Interfaces.JPG)
+![Machines-MachineSummary-Interfaces](https://github.com/kuangrenfengyu/maas_doc/blob/master/Machines-MachineSummary-Interfaces.JPG)
 
 在这里提供的网络配置有默认的 DHCP 自动获得地址和手动配置地址等两种方式。
 
@@ -141,7 +141,7 @@ http://<your.maas.ip>:5240/MAAS/
 
 #### 给服务器安装操作系统
 
-![查看服务器配置](deploy.jpg)
+![查看服务器配置](https://github.com/kuangrenfengyu/maas_doc/blob/master/deploy.jpg)
 
 ## 问题及对策
 

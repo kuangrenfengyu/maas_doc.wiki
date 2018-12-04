@@ -39,7 +39,7 @@ http://<your.maas.ip>:5240/MAAS/
 
 > 请注意，MAAS 默认的访问端口为 5240 ，请严格按照上面的地址输入，其实尖括号位置替换为你实际 MAAS 服务器上的地址。
 
-![login](https://github.com/kuangrenfengyu/maas_doc/blob/master/login.jpg)
+![login](https://github.com/kuangrenfengyu/maas_doc/blob/master/login.JPG)
 
 在此处输入刚才在命令行中初始化的用户名和密码。
 
